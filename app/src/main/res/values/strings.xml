@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginApp24</string>
+    <string name="logo_app">Logo app</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login_button">login</string>
+    <string name="create_an_account">Create_an_account</string>
+    <string name="username">Username</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="Sign_in">Sign in</string>
+</resources>
